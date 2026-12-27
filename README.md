@@ -12,3 +12,6 @@ NyxMux is built with the **Termux** project's terminal-emulator and
 terminal-view libraries (Apache License 2.0). Full credit to the Termux
 developers: https://github.com/termux/termux-app — see `NOTICE`.
 No Termux app code is copied; NyxMux app code is original.
+
+## Licence
+Apache License 2.0 — see `LICENSE`. Copyright (c) 2026 nyxora_xd.
