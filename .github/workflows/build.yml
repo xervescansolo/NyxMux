@@ -16,11 +16,11 @@ jobs:
       - name: Build release APK
         run: gradle assembleRelease -x lintVitalRelease --no-daemon
       - name: Rename APK
-        run: cp app/build/outputs/apk/release/app-release.apk NyxMux-v0.6.apk && ls -lh NyxMux-v0.6.apk
+        run: cp app/build/outputs/apk/release/app-release.apk NyxMux-v0.6.1.apk && ls -lh NyxMux-v0.6.1.apk
       - uses: actions/upload-artifact@v4
-        with: { name: NyxMux-v0.6, path: NyxMux-v0.6.apk }
+        with: { name: NyxMux-v0.6.1, path: NyxMux-v0.6.1.apk }
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create v0.6 NyxMux-v0.6.apk --title "NyxMux v0.6" --notes "Cyan + black + crimson terminal. Step 1: system shell, extra keys, session tabs UI." || gh release upload v0.6 NyxMux-v0.6.apk --clobber
+          gh release create v0.6.1 NyxMux-v0.6.1.apk --title "NyxMux v0.6.1" --notes "Cyan + black + crimson terminal. Step 1: system shell, extra keys, session tabs UI." || gh release upload v0.6.1 NyxMux-v0.6.1.apk --clobber
